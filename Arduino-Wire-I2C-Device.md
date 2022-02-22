@@ -8,6 +8,14 @@
     * can also loop on `Wire.available()` in handler
   * `onRequest(handler)` host requests data from slave device, ex: `I2C.readfrom()`
 
+## ATtiny817 TWI Peripheral
+
+* **not** a general purpose sercom (like SAMD)
+* single interrupt = `TWI Client Interrupt`
+  * `DIF` data interrupt
+  * `APIF` address match OR stop
+
+
 ## megaTinyCore Implementation
 
 * [source](https://github.com/SpenceKonde/megaTinyCore/tree/master/megaavr/libraries/Wire/src)
