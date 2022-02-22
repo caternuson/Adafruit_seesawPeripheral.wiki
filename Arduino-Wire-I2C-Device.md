@@ -11,7 +11,7 @@
 ## ATtiny817 TWI Peripheral
 
 * **not** a general purpose sercom (like SAMD)
-* single interrupt = `TWI Client Interrupt`
+* single interrupt `TWI0_TWIS` = `TWI Client Interrupt`
   * `DIF` data interrupt
   * `APIF` address match OR stop
 
