@@ -15,3 +15,4 @@
   * lots of config passed using `vars` struct ([def](https://github.com/SpenceKonde/megaTinyCore/blob/af404b28fac41f37f252992b5fbec781c6e306fb/megaavr/libraries/Wire/src/twi.h#L184))
   * `vars.user_onReceive`
   * `vars.user_onRequest`
+* (IRQ handler)[https://github.com/SpenceKonde/megaTinyCore/blob/af404b28fac41f37f252992b5fbec781c6e306fb/megaavr/libraries/Wire/src/twi.c#L496]
