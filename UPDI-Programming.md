@@ -21,3 +21,43 @@
                          +-+                   +-+
                          GND                   GND
 ```
+
+## Basic Test
+
+Read fuses:
+```
+pymcuprog -d attiny817 -t uart -u /dev/ttyUSB0 -m fuses read
+```
+
+Example output:
+```
+$ pymcuprog -d attiny817 -t uart -u /dev/ttyUSB0 -m fuses read
+Pinging device...
+Ping response: 1E9320
+Reading...
+Memory type: fuses
+------------
+0x001280: 00 
+
+0x001281: 00 
+
+0x001282: 02 
+
+0x001283: FF 
+
+0x001284: 00 
+
+0x001285: C5 
+
+0x001286: 04 
+
+0x001287: 00 
+
+0x001288: 00 
+
+0x001289: FF 
+------------
+
+
+Done.
+```
