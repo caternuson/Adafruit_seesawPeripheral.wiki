@@ -61,3 +61,15 @@ Memory type: fuses
 
 Done.
 ```
+
+## Quick Ref
+
+### Program
+```
+pymcuprog -d attiny817 -t uart -u /dev/ttyUSB0 -f firmware.hex write
+```
+### Erase
+```
+pymcuprog -d attiny817 -t uart -u /dev/ttyUSB0 -m flash erase
+```
+```
