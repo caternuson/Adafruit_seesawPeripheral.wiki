@@ -35,4 +35,6 @@ which is defined in [twi.c](https://github.com/SpenceKonde/megaTinyCore/blob/ab9
   * `SlaveIRQ_DataReadAck` puts data from `SDATA` register into `txBuffer`
   * `SlaveIRQ_DataWrite` puts data into `rxBuffer`
 
-
+User sketch uses `Wire.onReceive()` [[ref](https://github.com/SpenceKonde/megaTinyCore/blob/ab98b6afcb1e830e9e5536592f49f32eec114892/megaavr/libraries/Wire/src/Wire.cpp#L727)] and `Wire.onRequest()` [[ref](https://github.com/SpenceKonde/megaTinyCore/blob/ab98b6afcb1e830e9e5536592f49f32eec114892/megaavr/libraries/Wire/src/Wire.cpp#L751)] to register callbacks. These get stored in the `vars` member variable of `TwoWire`, which is a of type `twiData` [[ref](https://github.com/SpenceKonde/megaTinyCore/blob/ab98b6afcb1e830e9e5536592f49f32eec114892/megaavr/libraries/Wire/src/twi.h#L184)].
+  * `vars.user_onReceive =` whatever function is passed in by `Wire.onRecieve()`
+  * `vars.user_onRequest =` whatever function is passed in by `Wire.onRequest()`
