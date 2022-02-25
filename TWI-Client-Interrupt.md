@@ -28,11 +28,11 @@ void TwoWire::onSlaveIRQ(TWI_t *module) {
 }
 ```
 which is defined in [twi.c](https://github.com/SpenceKonde/megaTinyCore/blob/ab98b6afcb1e830e9e5536592f49f32eec114892/megaavr/libraries/Wire/src/twi.c#L496). This contains the main logic for determining what is happening and calling other helper funcs as appropriate. The helper funcs are:
-  * `SlaveIRQ_AddrRead`
+  * `SlaveIRQ_AddrRead` calls `NotifyUser_onReceive()` and `NotifyUser_onRequest()`
   * `SlaveIRQ_AddrWrite`
-  * `SlaveIRQ_Stop`
-  * `SlaveIRQ_DataReadNack`
-  * `SlaveIRQ_DataReadAck`
-  * `SlaveIRQ_DataWrite`
+  * `SlaveIRQ_Stop` calls `NotifyUser_onReceive()`
+  * `SlaveIRQ_DataReadNack` 
+  * `SlaveIRQ_DataReadAck` puts data from `SDATA` register into `txBuffer`
+  * `SlaveIRQ_DataWrite` puts data into `rxBuffer`
 
 
